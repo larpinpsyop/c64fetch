@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+
+# Change the sleeps if it is too slow for your preferences!
+
+B=$'\e[1;34m'
+C=$'\e[1;36m'
+R=$'\e[0m'
+
+printf "%s" "${C}"
+
+# Boot screen
+echo "    **** COMMODORE 64 BASIC V2 ****"
+echo " 64K RAM SYSTEM  38911 BASIC BYTES FREE"
+echo ""
+sleep 0.8
+
+# Prompt & simulated typing
+echo "READY."
+sleep 0.6
+echo 'LOAD"*",8,1'
+sleep 0.4
+
+# Disk drive loading sequence
+echo "SEARCHING FOR *"
+sleep 1.2
+echo "LOADING"
+sleep 1.8
+echo "READY."
+sleep 0.5
+echo "RUN"
+sleep 0.4
+
+printf "%s\n" "${R}"
+
+neofetch --off
