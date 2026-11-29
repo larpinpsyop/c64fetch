@@ -8,3 +8,5 @@ To set up c64fetch,
 4. Done!
 
 If you want to change how fast each line loads, change the "sleep" values in c64fetch and your neofetch config. The default is quite slow because I made it to feel like its a C64 loading things, but you don't have to keep it that way. Delete the sleeps entirely if you want it all to be instant.
+
+<img width="1920" height="1080" alt="c64wall" src="https://github.com/user-attachments/assets/408a4e71-fa4a-4947-88e7-3c78e19f0e7b" />
