@@ -1,3 +1,4 @@
+<img width="648" height="398" alt="dfgfd" src="https://github.com/user-attachments/assets/8566d5ac-af78-4729-a670-d8cbc58967ef" />
 # c64fetch
 A neofetch config reminiscent of the Commodore 64
 
